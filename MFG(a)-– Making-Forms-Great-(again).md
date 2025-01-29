@@ -2,8 +2,6 @@ The **`mfga` (Making Forms Great Again)** package is an **ultra-lightweight, dep
 
 ---
 
-This keeps the original flow but highlights its ultra-lightweight nature and compliance with web standards right from the start. Let me know if you'd like any further refinements! 🚀
-
 **Key Features:**
 
 1. **Simplified Form Submission Handling:**
